@@ -1,0 +1,459 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.background{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(45deg,#f0a5f1,#fff, #cc88f1);
+}
+.background .header{
+    display: flex;
+    align-items: baseline;
+}
+.background .header .title{
+    font-size: 50px;
+    padding-top: 5%;
+    padding-left: 30%;
+    padding-right: 20%;
+}
+.background .box {
+    padding-left: 27%;
+    padding-top: 15px;
+}
+.background .btn{
+    background-color: #fff;
+    border-radius: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 25px;
+    word-spacing: 20px;
+    font-weight: bolder;
+    color: rgb(83, 81, 81) ;
+}
+.background .day{
+    display: flex;
+    padding-left: 46%;
+    padding-top: 30px;
+}
+.background .day .box1{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 23px;
+}
+.background .day .box2{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 23px;
+}
+.background .day .box3{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 23px;
+}
+.background .day .box4{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(228, 122, 228);
+    margin-right: 23px;
+}
+.background .dayrow1{
+    display: flex;
+    padding-left: 29%;
+    padding-top: 30px;
+}
+.background .dayrow1 .box5{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(228, 122, 228);
+    margin-right: 23px;
+}
+.background .dayrow1 .box6{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 23px;
+}
+.background .dayrow1 .box7{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 23px;
+}
+.background .dayrow1 .box8{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 23px;
+}
+.background .dayrow1 .box9{
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 23px;
+}
+.background .dayrow1 .box10{
+    padding-left: 9px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 17px;
+}
+.background .dayrow1 .box11{
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(228, 122, 228);
+    margin-right: 17px;
+    margin-left: 9px;
+}
+.background .dayrow2{
+    display: flex;
+    padding-left: 28.3%;
+    padding-top: 30px;
+}
+.background .dayrow2 .box12{
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(228, 122, 228);
+    margin-right: 17px;
+    margin-left: 9px
+}
+.background .dayrow2 .box13{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow2 .box14{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow2 .box15{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow2 .box16{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 16px;
+    margin-left: 6px
+}
+.background .dayrow2 .box17{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 16px;
+    margin-left: 6px
+}
+.background .dayrow2 .box18{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(228, 122, 228);
+    margin-right: 16px;
+    margin-left: 6px
+}
+.background .dayrow3{
+    display: flex;
+    padding-left: 28.3%;
+    padding-top: 30px;
+}
+.background .dayrow3 .box19{
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(228, 122, 228);
+    margin-right: 18px;
+    margin-left: 10px
+}
+.background .dayrow3 .box20{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow3 .box21{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow3 .box22{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow3 .box23{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow3 .box24{
+    padding-left: 5.5px;
+    padding-right: 1.5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 17px;
+    margin-left: 7px
+}
+.background .dayrow3 .box25{
+    padding-left: 5.5px;
+    padding-right: 1.5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(228, 122, 228);
+    margin-right: 16px;
+    margin-left: 6px
+}
+.background .dayrow4 {
+     display: flex;
+    padding-left: 28.3%;
+    padding-top: 30px;
+}
+.background .dayrow4 .box26{
+padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(228, 122, 228);
+    margin-right: 18px;
+    margin-left: 10px
+}
+.background .dayrow4 .box27{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow4 .box28{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow4 .box29{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow4 .box30{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .dayrow4 .box31{
+    padding-left: 6px;
+    padding-right: 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(246, 196, 246);
+    margin-right: 15px;
+    margin-left: 5px
+}
+.background .folder{
+    display: flex;
+    padding-top: 5%;
+    padding-left: 25%;
+}
+.background .folder .text{
+    width: 43%;
+    height: 2px;
+    background-color: black;
+    margin: 10px;
+}
+.background .folder .bless{
+    font-size: large;
+    font-weight: bold;
+}
+.background .folder .blessing{
+    font-size: large;
+    font-weight: bold;
+}
+
